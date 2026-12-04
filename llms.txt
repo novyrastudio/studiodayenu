@@ -1,0 +1,18 @@
+# Studio Dayenu
+> Agência digital especializada em websites, landing pages, lojas virtuais, SEO, GEO e identidade visual.
+
+## Principais páginas
+- [Serviços](https://www.seudominio.com.br/servicos/): todos os serviços e para quem servem
+- [Soluções por segmento](https://www.seudominio.com.br/solucoes/): 18 segmentos atendidos
+- [Projetos](https://www.seudominio.com.br/projetos/): 4 projetos reais desenvolvidos pela agência (Fornalha 147, Automotive Luxe, Essência Estética e Energia Solar) e conceitos de interface
+- [Sobre nós](https://www.seudominio.com.br/sobre/)
+- [Blog](https://www.seudominio.com.br/blog/): artigos de exemplo sobre SEO, GEO e conversão
+- [Contato](https://www.seudominio.com.br/contato/)
+- [Política de privacidade](https://www.seudominio.com.br/privacidade/)
+
+## Contato
+- WhatsApp: https://wa.me/5527999999999
+- E-mail: contato@seudominio.com.br
+
+## Observação
+Os projetos do portfólio são websites reais desenvolvidos pela agência; os conceitos de interface e os artigos do blog são conteúdos demonstrativos. Este arquivo ajuda na compreensão do site e não garante indexação ou citação por IAs.

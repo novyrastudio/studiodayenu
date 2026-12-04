@@ -1,0 +1,1 @@
+window.SITE_CONFIG={"whatsapp": "5527999999999", "mensagem": "Olá! Quero transformar meu negócio com um projeto digital. Podemos conversar?", "capturas": false};
