@@ -36,4 +36,4 @@ Por padrão, os mockups mostram uma **prévia ao vivo** do próprio site dentro 
 Todas as páginas e URLs, SEO e GEO (títulos, descrições, JSON-LD, canonical), `llms.txt`, `llms-full.txt` (atualizados), `sitemap.xml` (com as 3 novas páginas), `robots.txt`, `manifest.webmanifest`, formulário de contato e botões de WhatsApp.
 
 ## Pendente de configuração
-Troque o domínio `seudominio.com.br`, o nome “Studio Dayenu” e o número de WhatsApp em `assets/config.js` e nos metadados antes de publicar.
+Domínio configurado como `studiodayenu.pages.dev` e WhatsApp em `assets/config.js`. Se o endereço final for outro, troque `studiodayenu.pages.dev` em todos os arquivos.

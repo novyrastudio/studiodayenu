@@ -8,177 +8,177 @@
 Um site que apresenta sua empresa com clareza e leva o visitante ao contato.
 Problema que resolve: Empresa sem site, ou com um que não passa confiança.
 Indicado para: Empresas que vendem por relacionamento e indicação.
-URL: https://www.seudominio.com.br/servicos/#websites-institucionais
+URL: https://studiodayenu.pages.dev/servicos/#websites-institucionais
 
 ### Landing pages de alta conversão
 Uma página com um único objetivo: transformar visita em conversa comercial.
 Problema que resolve: Tráfego pago ou orgânico que não vira contato.
 Indicado para: Campanhas, lançamentos e ofertas específicas.
-URL: https://www.seudominio.com.br/servicos/#landing-pages
+URL: https://studiodayenu.pages.dev/servicos/#landing-pages
 
 ### Lojas virtuais e e-commerce
 Loja com catálogo, carrinho e pagamento integrados, pensada para vender.
 Problema que resolve: Vendas presas ao balcão ou ao WhatsApp manual.
 Indicado para: Comércios que querem vender fora do horário e da cidade.
-URL: https://www.seudominio.com.br/servicos/#lojas-virtuais
+URL: https://studiodayenu.pages.dev/servicos/#lojas-virtuais
 
 ### Redesign de websites
 Reconstrução de sites que perderam aparência, velocidade ou resultado.
 Problema que resolve: Site antigo, lento ou que não funciona no celular.
 Indicado para: Empresas que já têm site e sentem que ele as atrasa.
-URL: https://www.seudominio.com.br/servicos/#redesign
+URL: https://studiodayenu.pages.dev/servicos/#redesign
 
 ### SEO técnico
 Estrutura, velocidade e marcação para o Google entender e indexar seu site.
 Problema que resolve: Páginas que não aparecem ou caem nas buscas.
 Indicado para: Sites novos e sites com tráfego orgânico estagnado.
-URL: https://www.seudominio.com.br/servicos/#seo-tecnico
+URL: https://studiodayenu.pages.dev/servicos/#seo-tecnico
 
 ### SEO local
 Presença em buscas como “perto de mim” e no Google Maps.
 Problema que resolve: Concorrente aparecendo na sua região e você não.
 Indicado para: Negócios com atendimento físico ou por região.
-URL: https://www.seudominio.com.br/servicos/#seo-local
+URL: https://studiodayenu.pages.dev/servicos/#seo-local
 
 ### GEO: Generative Engine Optimization
 Conteúdo e dados estruturados que ajudam IAs a entender e citar sua empresa.
 Problema que resolve: Marca ausente quando alguém pergunta a uma IA sobre seu segmento.
 Indicado para: Empresas que querem ser encontradas também em respostas de IA.
-URL: https://www.seudominio.com.br/servicos/#geo
+URL: https://studiodayenu.pages.dev/servicos/#geo
 
 ### Otimização para buscadores com IA
 Respostas objetivas, entidades claras e fontes confiáveis para AI Overviews e assistentes.
 Problema que resolve: Conteúdo que as IAs não conseguem resumir nem atribuir a você.
 Indicado para: Quem já produz conteúdo e quer aumentar sua chance de ser citado.
-URL: https://www.seudominio.com.br/servicos/#busca-com-ia
+URL: https://studiodayenu.pages.dev/servicos/#busca-com-ia
 
 ### Identidade visual e branding
 Logo, cores, tipografia e tom de voz coerentes em todos os pontos de contato.
 Problema que resolve: Marca com aparência improvisada ou inconsistente.
 Indicado para: Negócios novos ou em reposicionamento.
-URL: https://www.seudominio.com.br/servicos/#branding
+URL: https://studiodayenu.pages.dev/servicos/#branding
 
 ### Estratégia digital
 Plano que define público, canais, mensagens e prioridades antes de produzir.
 Problema que resolve: Ações soltas, sem direção nem métrica.
 Indicado para: Empresas que querem crescer com método.
-URL: https://www.seudominio.com.br/servicos/#estrategia-digital
+URL: https://studiodayenu.pages.dev/servicos/#estrategia-digital
 
 ### Manutenção de websites
 Atualizações, backups, segurança e pequenas melhorias contínuas.
 Problema que resolve: Site esquecido, vulnerável ou desatualizado.
 Indicado para: Quem não quer depender de resolver problemas técnicos sozinho.
-URL: https://www.seudominio.com.br/servicos/#manutencao
+URL: https://studiodayenu.pages.dev/servicos/#manutencao
 
 ### Otimização de performance
 Ajustes de carregamento, imagens e código para um site rápido.
 Problema que resolve: Visitantes que saem antes da página abrir.
 Indicado para: Sites lentos, principalmente no celular.
-URL: https://www.seudominio.com.br/servicos/#performance
+URL: https://studiodayenu.pages.dev/servicos/#performance
 
 ### Integrações e automações
 WhatsApp, agenda, CRM, e-mail e formulários conectados ao seu processo.
 Problema que resolve: Leads que se perdem entre planilhas e mensagens.
 Indicado para: Equipes comerciais com volume de contatos.
-URL: https://www.seudominio.com.br/servicos/#integracoes
+URL: https://studiodayenu.pages.dev/servicos/#integracoes
 
 ### Experiências digitais personalizadas
 Interações, 3D e animações sob medida para marcas que querem se destacar.
 Problema que resolve: Presença digital igual à de todo mundo.
 Indicado para: Marcas com público exigente e ambição de autoridade.
-URL: https://www.seudominio.com.br/servicos/#experiencias-personalizadas
+URL: https://studiodayenu.pages.dev/servicos/#experiencias-personalizadas
 
 ## Segmentos atendidos
 ### Clínicas de estética
 Enquanto sua clínica oferece experiências transformadoras, sua presença digital precisa transmitir o mesmo nível de excelência.
 O que oferecemos: Website para clínicas; Página de procedimentos; Apresentação dos profissionais; Agendamento de consultas; Integração com WhatsApp; SEO local; Estratégia de posicionamento.
-URL: https://www.seudominio.com.br/solucoes/clinicas-de-estetica/
+URL: https://studiodayenu.pages.dev/solucoes/clinicas-de-estetica/
 
 ### Clínicas odontológicas
 Quem procura dentista pesquisa antes de ligar. Seu site decide se a consulta é marcada ou se o paciente vai para o consultório ao lado.
 O que oferecemos: Uma página para cada especialidade; Conteúdo que explica tratamentos sem promessas exageradas; Agendamento e avaliação inicial; Mapa, rotas e horários; SEO local por bairro; Respeito às normas de publicidade do CRO.
-URL: https://www.seudominio.com.br/solucoes/clinicas-odontologicas/
+URL: https://studiodayenu.pages.dev/solucoes/clinicas-odontologicas/
 
 ### Médicos e profissionais da saúde
 Confiança vem antes da consulta. Seu site precisa mostrar quem você é, como atende e o que o paciente pode esperar.
 O que oferecemos: Perfil profissional completo; Páginas por especialidade e condição atendida; Agendamento online ou por WhatsApp; Artigos educativos; SEO local; Conteúdo alinhado às normas do conselho profissional.
-URL: https://www.seudominio.com.br/solucoes/medicos-e-profissionais-da-saude/
+URL: https://studiodayenu.pages.dev/solucoes/medicos-e-profissionais-da-saude/
 
 ### Psicólogos
 Procurar um psicólogo já é um passo difícil. Seu site precisa acolher antes mesmo do primeiro contato.
 O que oferecemos: Texto acolhedor sobre sua abordagem; Atendimento online e presencial explicados; Contato discreto por WhatsApp; Blog para dúvidas frequentes; SEO local e por tema; Sem exposição de pacientes ou promessas de cura.
-URL: https://www.seudominio.com.br/solucoes/psicologos/
+URL: https://studiodayenu.pages.dev/solucoes/psicologos/
 
 ### Oficinas mecânicas
 Seu próximo cliente pode estar procurando uma oficina como a sua agora mesmo. Sua empresa precisa ser encontrada e transmitir confiança antes mesmo da primeira ligação.
 O que oferecemos: Site institucional; Serviços automotivos detalhados; Solicitação de orçamento; Botão de WhatsApp; Localização e horários; SEO local.
-URL: https://www.seudominio.com.br/solucoes/oficinas-mecanicas/
+URL: https://studiodayenu.pages.dev/solucoes/oficinas-mecanicas/
 
 ### Restaurantes e deliveries
 Fome não espera. Quem procura onde comer decide em segundos, e o cardápio precisa estar a um toque.
 O que oferecemos: Cardápio digital leve; Pedidos pelo WhatsApp; Mapa e horários de funcionamento; Galeria de pratos; Reservas; SEO local e Google Maps.
-URL: https://www.seudominio.com.br/solucoes/restaurantes-e-deliveries/
+URL: https://studiodayenu.pages.dev/solucoes/restaurantes-e-deliveries/
 
 ### Imobiliárias
 O comprador compara dezenas de imóveis antes de falar com um corretor. Seu site precisa fazer sua carteira parecer a melhor.
 O que oferecemos: Vitrine de imóveis com filtros; Páginas por bairro e tipo de imóvel; Captura de leads; WhatsApp direto do imóvel; Integração com seu sistema de carteira; SEO por região.
-URL: https://www.seudominio.com.br/solucoes/imobiliarias/
+URL: https://studiodayenu.pages.dev/solucoes/imobiliarias/
 
 ### Escritórios de advocacia
 Clientes contratam advogados em quem confiam. Sua presença digital precisa ter a seriedade do seu escritório.
 O que oferecemos: Áreas de atuação em páginas próprias; Perfil da equipe; Artigos jurídicos informativos; Contato seguro; SEO local e por área; Conformidade com as diretrizes da OAB.
-URL: https://www.seudominio.com.br/solucoes/escritorios-de-advocacia/
+URL: https://studiodayenu.pages.dev/solucoes/escritorios-de-advocacia/
 
 ### Academias e profissionais fitness
 Ninguém se matricula em um lugar que não consegue imaginar. Mostre estrutura, energia e resultado antes da aula experimental.
 O que oferecemos: Agendamento de aula experimental; Planos e modalidades; Grade de horários; Galeria da estrutura; WhatsApp para matrícula; SEO local.
-URL: https://www.seudominio.com.br/solucoes/academias-e-profissionais-fitness/
+URL: https://studiodayenu.pages.dev/solucoes/academias-e-profissionais-fitness/
 
 ### Empresas de construção civil
 Obras grandes começam com confiança. Seu site precisa provar capacidade técnica antes da reunião de orçamento.
 O que oferecemos: Portfólio de obras com detalhes técnicos; Apresentação do processo construtivo; Solicitação de orçamento; Certificações reais da empresa; Páginas por tipo de obra; SEO por região.
-URL: https://www.seudominio.com.br/solucoes/empresas-de-construcao-civil/
+URL: https://studiodayenu.pages.dev/solucoes/empresas-de-construcao-civil/
 
 ### Lojas e comércios
 Quem passa na vitrine online decide em segundos. Sua loja precisa vender mesmo com a porta fechada.
 O que oferecemos: Catálogo online; E-commerce integrado a pagamento; Atendimento por WhatsApp; Google Meu Negócio alinhado ao site; Páginas de promoções; SEO local e de produto.
-URL: https://www.seudominio.com.br/solucoes/lojas-e-comercios/
+URL: https://studiodayenu.pages.dev/solucoes/lojas-e-comercios/
 
 ### Prestadores de serviços
 Quando alguém precisa de um serviço com urgência, contrata quem aparece e passa segurança.
 O que oferecemos: Uma página para cada serviço; Orçamento rápido; Região atendida explicada; WhatsApp em destaque; SEO local; Elementos de confiança reais.
-URL: https://www.seudominio.com.br/solucoes/prestadores-de-servicos/
+URL: https://studiodayenu.pages.dev/solucoes/prestadores-de-servicos/
 
 ### Empresas B2B
 Compras B2B têm ciclo longo. Seu site precisa trabalhar em cada etapa, da pesquisa à proposta.
 O que oferecemos: Páginas de solução por problema; Materiais ricos para download; Formulários qualificados; Cases reais e autorizados; SEO e GEO para termos técnicos; Integração com CRM.
-URL: https://www.seudominio.com.br/solucoes/empresas-b2b/
+URL: https://studiodayenu.pages.dev/solucoes/empresas-b2b/
 
 ### Indústrias
 Compradores industriais pesquisam fornecedores antes de pedir cotação. Seu site é o primeiro filtro.
 O que oferecemos: Catálogo técnico; Fichas e documentos para download; Solicitação de cotação; Certificações reais; SEO técnico; Versões em outros idiomas.
-URL: https://www.seudominio.com.br/solucoes/industrias/
+URL: https://studiodayenu.pages.dev/solucoes/industrias/
 
 ### Infoprodutores e especialistas
 Seu conhecimento vale mais quando é fácil de entender e de comprar. Sua página precisa conduzir à decisão.
 O que oferecemos: Página de vendas; Autoridade e trajetória; Captura de leads; Integração com checkout e e-mail; Blog para atrair público; GEO para ser citado como referência.
-URL: https://www.seudominio.com.br/solucoes/infoprodutores-e-especialistas/
+URL: https://studiodayenu.pages.dev/solucoes/infoprodutores-e-especialistas/
 
 
 ### Estúdios de beleza
 Seu estúdio cuida de cada detalhe. Seu site também precisa cuidar.
 O que oferecemos: Serviços organizados por categoria; Galeria de trabalhos; Agendamento online com dias e horários disponíveis; Botão de WhatsApp; Localização e horários; SEO local.
-URL: https://www.seudominio.com.br/solucoes/estudios-de-beleza/
+URL: https://studiodayenu.pages.dev/solucoes/estudios-de-beleza/
 
 ### Instalações elétricas
 Antes de ligar, o cliente quer saber se você resolve o problema dele.
 O que oferecemos: Serviços separados por tipo de instalação; Atendimento residencial e comercial; Manutenção, projetos e serviços especializados; Área de atendimento; Solicitação de orçamento e WhatsApp; SEO local.
-URL: https://www.seudominio.com.br/solucoes/instalacoes-eletricas/
+URL: https://studiodayenu.pages.dev/solucoes/instalacoes-eletricas/
 
 ### Energia solar
 Energia solar se decide com confiança. Seu site precisa explicar, mostrar e simplificar.
 O que oferecemos: Soluções residenciais, comerciais, industriais e rurais; Projetos realizados; Etapas da instalação; Simulador de economia; Formulário de orçamento; SEO local e por solução.
-URL: https://www.seudominio.com.br/solucoes/energia-solar/
+URL: https://studiodayenu.pages.dev/solucoes/energia-solar/
 
 ## Projetos reais
 ### Fornalha 147
@@ -229,8 +229,7 @@ P: Como solicito um orçamento?
 R: Pela página de contato, que monta uma mensagem pronta para o nosso WhatsApp, ou diretamente pelos botões do site.
 
 ## Contato
-- WhatsApp: https://wa.me/5527999999999
-- E-mail: contato@seudominio.com.br
+- WhatsApp: https://wa.me/5527992923107
 
 ## Observação
 Os projetos do portfólio são websites reais desenvolvidos pela agência; os conceitos de interface e os artigos do blog são conteúdos demonstrativos. Este arquivo ajuda na compreensão do site e não garante indexação ou citação por IAs.
