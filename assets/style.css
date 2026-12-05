@@ -573,3 +573,10 @@ footer ul a:hover{padding-left:6px;text-decoration:none;color:var(--fire)}
 .hero h1{max-width:20ch;font-size:clamp(2.1rem,4.6vw,4.7rem);line-height:.98;letter-spacing:-.035em}
 .hero .sub{max-width:44ch}
 @media(max-width:560px){.hero h1{font-size:clamp(2rem,9.5vw,2.7rem);max-width:100%;line-height:1}}
+
+/* aviso de cookies e telefone */
+.ck{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:760px;margin:0 auto;display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding:16px 20px;border-radius:20px;background:rgba(20,10,14,.96);color:#f4e9ec;border:1px solid rgba(217,155,170,.35);font-size:.86rem;line-height:1.45;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.ck p{margin:0;flex:1 1 300px}.ck a{color:#f4c2cf;text-decoration:underline}.ck div{display:flex;gap:10px}
+.ck button{cursor:pointer;border-radius:999px;padding:10px 20px;font:inherit;font-weight:700;border:1px solid rgba(217,155,170,.5);background:transparent;color:#f4e9ec}
+.ck .ck-yes{background:#a3395a;border-color:#a3395a;color:#fff}
+.ft-tel{margin-top:10px}.ft-tel a{color:inherit;text-decoration:underline}
