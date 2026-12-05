@@ -560,3 +560,16 @@ footer ul a:hover{padding-left:6px;text-decoration:none;color:var(--fire)}
   .m.g,.pills a,.contact{-webkit-backdrop-filter:none;backdrop-filter:none}
 }
 @media (prefers-reduced-data:reduce){.figure .g1,.figure .g2,.figure .g3{display:none}}
+
+/* ajustes de conversão */
+.hero-cta{position:relative;z-index:4;margin-top:26px}
+.pain-groups{display:grid;gap:clamp(26px,3vw,44px)}
+.pgrp h3{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#d99baa;margin:0 0 4px}
+.pgrp .pain li{padding:18px 0 18px 70px}
+.pgrp .pain li::before{top:20px}
+.stat.txt b{font-size:clamp(2.2rem,3.6vw,3.4rem);letter-spacing:-.04em;line-height:1;padding-bottom:.08em}
+.pf-badge{position:absolute;top:16px;left:16px;z-index:5;padding:7px 14px;border-radius:999px;font-size:.66rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#f4d9e0;background:rgba(16,9,12,.62);border:1px solid rgba(217,155,170,.45)}
+/* hero: título mais longo */
+.hero h1{max-width:20ch;font-size:clamp(2.1rem,4.6vw,4.7rem);line-height:.98;letter-spacing:-.035em}
+.hero .sub{max-width:44ch}
+@media(max-width:560px){.hero h1{font-size:clamp(2rem,9.5vw,2.7rem);max-width:100%;line-height:1}}
